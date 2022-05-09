@@ -16,5 +16,26 @@ For each workflow in Ilastik an iterativ approach was followed. Segmentating few
 <img width="961" alt="03_prediction" src="https://user-images.githubusercontent.com/41990781/167452049-188d38b8-e970-4b3e-b5ee-f5ae53512ec0.png">
 <img width="961" alt="03_thresholding" src="https://user-images.githubusercontent.com/41990781/167452079-4a3284c7-77af-4d89-b32e-f8f28e279460.png">
 
+The image was then exported as tiff to see the mask.
+![Segmentation](https://user-images.githubusercontent.com/41990781/167455961-02d4af58-06b0-4fd7-afcd-b44fe9f180e1.jpg)
+
+
+## Pixel Classification
+The image was manually labeled until the prediction seemed reasonable.
+<img width="961" alt="label" src="https://user-images.githubusercontent.com/41990781/167453014-6c2a91a5-dee7-429f-96de-f2a2c27c9b91.png">
+
+## Autocontext
+The image was labeled in two stages.
+![1_stage_label](https://user-images.githubusercontent.com/41990781/167454522-3821b9bc-08ae-41c3-9b9d-ae14d14e782f.png)
+![2_stage_label](https://user-images.githubusercontent.com/41990781/167454559-d7072399-48ae-459f-87e6-089edbbd20ec.png)
+
+The image was then exported as tiff to see the mask.
+![Segmentation](https://user-images.githubusercontent.com/41990781/167454604-69a5eece-a3c7-4fd4-bffd-9b1dc9ad6d5e.jpg)
+
+
+## Export
+For the exports shown above the following settings were used.
+![Export_tiff_01](https://user-images.githubusercontent.com/41990781/167456261-f7465f2b-9d0c-4ccf-b2fa-29d6073a79f4.png)
+
 
 
